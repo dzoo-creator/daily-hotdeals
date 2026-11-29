@@ -1,0 +1,3 @@
+scripts/data/cache/
+scripts/data/*.log
+tmp/
