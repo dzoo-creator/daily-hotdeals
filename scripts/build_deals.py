@@ -15,6 +15,7 @@ import datetime as dt
 import json
 import os
 import re
+import time
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -294,8 +295,11 @@ def main():
         title = item.get("title") or ""
         reason = None
         blocked_id = "wiki-%s-%s" % ("coupang" if item.get("mall") == "쿠팡" else "toss", item.get("productId"))
+        ends = item.get("endsAtEpoch")
         if blocked_id in blocked:
             reason = blocked[blocked_id]
+        elif ends and ends < time.time():
+            reason = "특가 종료(%s)" % dt.datetime.fromtimestamp(ends, KST).strftime("%m/%d %H:%M")
         elif not (item.get("buyUrl") or item.get("url")):
             reason = "구매 링크 없음"
         elif item.get("category") in EXCLUDE_CATEGORY:
