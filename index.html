@@ -388,6 +388,12 @@
   footer.site b{color:var(--ink-2)}
   body.lock{overflow:hidden}
 
+  @media (max-width:430px){
+    .brand-name{display:none}
+    .brand-mark{width:32px;height:32px;font-size:17px}
+    .search{height:38px}
+  }
+  .nowtag{padding:1px 5px;border-radius:5px;background:var(--good-bg);color:var(--good);font-size:9.5px;font-weight:800}
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
   }
@@ -466,7 +472,7 @@
 </div>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
-  <button class="modal-backdrop" id="modalBackdrop" type="button" aria-label="닫기"></button>
+  <button class="modal-backdrop" id="modalBackdrop" type="button" tabindex="-1" aria-hidden="true" aria-label="배경을 눌러 닫기"></button>
   <div class="sheet" id="sheet" tabindex="-1"></div>
 </div>
 
@@ -862,20 +868,33 @@
     if (diff > 0) verdict = '지금 가격이 30일 평균보다 <b>' + fmtWon(Math.round(avg - price)) + ' (' + diff + '%)</b> 저렴해요.';
     else if (diff < 0) verdict = '지금 가격이 30일 평균보다 <b style="color:var(--sale)">' + fmtWon(Math.round(price - avg)) + ' (' + Math.abs(diff) + '%)</b> 비싸요.';
     else verdict = '지금 가격이 30일 평균가와 같아요.';
-    return '<section class="m-block"><h3>최근 30일 가격 기록 <small>' + esc(h.source || '') + (h.changes ? ' · 변동 ' + h.changes + '회' : '') + '</small></h3>' +
+    return '<section class="m-block"><h3>최근 ' + esc(h.period || '30일') + ' 가격 기록 <small>' + esc(h.source || '') + (h.changes ? ' · 변동 ' + h.changes + '회' : '') + '</small></h3>' +
       rows + track + '<p class="m-verdict">' + verdict + '</p></section>';
   }
 
   function offersHTML(d) {
     var list = Array.isArray(d.priceOffers) ? d.priceOffers.filter(function (o) { return o && typeof o.price === 'number'; }) : [];
-    var rows = list.slice().sort(function (a, b) { return (a.price + (a.shippingCost || 0)) - (b.price + (b.shippingCost || 0)); });
-    if (!rows.length) return '';
+    if (!list.length) return '';
+    var primary = {
+      mall: mallName(d), price: d.price, shippingCost: typeof d.shippingCost === 'number' ? d.shippingCost : 0,
+      condition: d.priceCondition || '이 페이지에서 확인한 가격', primary: true, url: ''
+    };
+    var seen = {};
+    var all = [primary].concat(list).filter(function (o) {
+      var key = o.mall + '|' + o.price;
+      if (seen[key]) return false;
+      seen[key] = 1;
+      return true;
+    });
+    var rows = all.sort(function (a, b) { return (a.price + (a.shippingCost || 0)) - (b.price + (b.shippingCost || 0)); });
     var best = rows[0];
     var html = rows.map(function (o) {
       var total = o.price + (o.shippingCost || 0);
       var cond = [o.condition, o.shippingCost === 0 ? '배송비 포함' : (o.shippingCost ? '배송비 ' + won.format(o.shippingCost) + '원' : ''), o.checkedOn ? o.checkedOn.slice(5).replace('-', '/') + ' 확인' : ''].filter(Boolean).join(' · ');
       var isBest = o === best;
-      var inner = '<span class="shop">' + esc(o.mall || '') + '</span><span class="amt">' + fmtWon(total) + '</span>' +
+      var tag = o.primary ? '현재 특가' : '';
+      var inner = '<span class="shop">' + esc(o.mall || '') + (tag ? ' <span class="nowtag">' + tag + '</span>' : '') + '</span>' +
+        '<span class="amt">' + fmtWon(total) + '</span>' +
         (cond ? '<span class="cond">' + esc(cond) + '</span>' : '');
       return '<li>' + (o.url
         ? '<a class="offer' + (isBest ? ' best' : '') + '" href="' + esc(o.url) + '" target="_blank" rel="noopener noreferrer">' + inner + '</a>'
