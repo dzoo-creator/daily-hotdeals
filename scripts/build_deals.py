@@ -21,6 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEALS = os.path.join(ROOT, "deals.json")
 INDEX = os.path.join(ROOT, "index.html")
 WIKI = os.path.join(ROOT, "scripts", "data", "wiki-deals.json")
+BLOCK = os.path.join(ROOT, "scripts", "data", "deal-blocklist.json")
 KST = dt.timezone(dt.timedelta(hours=9))
 
 # 가족 생활과 무관해 걷어내는 품목
@@ -276,11 +277,26 @@ def main():
         wiki = json.load(fh)
 
     today = dt.datetime.now(KST).date().isoformat()
+
+    # 직전 실행 대비 가격이 올라 뺀 딜(until 까지 다시 넣지 않는다).
+    blocked = {}
+    if os.path.exists(BLOCK):
+        try:
+            with open(BLOCK, encoding="utf-8") as fh:
+                for row in json.load(fh).get("items", []):
+                    if not row.get("until") or row["until"] >= today:
+                        blocked[row["id"]] = row.get("reason") or "가격 인상 제외"
+        except (ValueError, KeyError):
+            blocked = {}
+
     keep, dropped = [], []
     for item in wiki["items"]:
         title = item.get("title") or ""
         reason = None
-        if not (item.get("buyUrl") or item.get("url")):
+        blocked_id = "wiki-%s-%s" % ("coupang" if item.get("mall") == "쿠팡" else "toss", item.get("productId"))
+        if blocked_id in blocked:
+            reason = blocked[blocked_id]
+        elif not (item.get("buyUrl") or item.get("url")):
             reason = "구매 링크 없음"
         elif item.get("category") in EXCLUDE_CATEGORY:
             reason = "카테고리 제외(%s)" % item.get("category")
