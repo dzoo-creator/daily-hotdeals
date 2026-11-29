@@ -865,9 +865,10 @@
       '<div class="ph-track"><span class="ph-mark" style="left:' + pos.toFixed(1) + '%"></span></div>' +
       '<div class="ph-cap"><span>최저 ' + fmtWon(lo) + '</span><span>최고 ' + fmtWon(hi) + '</span></div>';
     var verdict;
-    if (diff > 0) verdict = '지금 가격이 30일 평균보다 <b>' + fmtWon(Math.round(avg - price)) + ' (' + diff + '%)</b> 저렴해요.';
-    else if (diff < 0) verdict = '지금 가격이 30일 평균보다 <b style="color:var(--sale)">' + fmtWon(Math.round(price - avg)) + ' (' + Math.abs(diff) + '%)</b> 비싸요.';
-    else verdict = '지금 가격이 30일 평균가와 같아요.';
+    var per = esc(h.period || '30일');
+    if (diff > 0) verdict = '지금 가격이 최근 ' + per + ' 평균보다 <b>' + fmtWon(Math.round(avg - price)) + ' (' + diff + '%)</b> 저렴해요.';
+    else if (diff < 0) verdict = '지금 가격이 최근 ' + per + ' 평균보다 <b style="color:var(--sale)">' + fmtWon(Math.round(price - avg)) + ' (' + Math.abs(diff) + '%)</b> 비싸요.';
+    else verdict = '지금 가격이 최근 ' + per + ' 평균가와 같아요.';
     return '<section class="m-block"><h3>최근 ' + esc(h.period || '30일') + ' 가격 기록 <small>' + esc(h.source || '') + (h.changes ? ' · 변동 ' + h.changes + '회' : '') + '</small></h3>' +
       rows + track + '<p class="m-verdict">' + verdict + '</p></section>';
   }
