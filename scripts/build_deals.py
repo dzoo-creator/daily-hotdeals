@@ -232,6 +232,8 @@ def enrich_curated(deal):
     out.pop("source", None) if out.get("source") == "curated" else None
     if out.get("category") == "fashion":
         out["category"] = "style"
+    if out.get("category") == "living" and has(deal.get("title", ""), ["클렌징", "클렌저", "폼 2", "토너", "에센스", "앰플", "세럼"]):
+        out["category"] = "style"
     hist = deal.get("priceHistory") or {}
     average = hist.get("averagePrice")
     price = deal.get("price")

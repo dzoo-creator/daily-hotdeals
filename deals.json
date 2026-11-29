@@ -1,7 +1,7 @@
 {
  "schemaVersion": 5,
  "date": "2026-11-29",
- "updatedAt": "2026-11-29T09:56:27+09:00",
+ "updatedAt": "2026-11-29T09:58:16+09:00",
  "malls": [
   "카카오 톡딜",
   "쿠팡",
@@ -1060,7 +1060,7 @@
   },
   {
    "id": "living-misha-cleansingfoam-2",
-   "category": "living",
+   "category": "style",
    "mall": "쿠팡",
    "tag": "15% 저렴",
    "title": "미샤 수퍼 아쿠아 울트라 히알론 클렌징 폼 200ml 2개 기획",
