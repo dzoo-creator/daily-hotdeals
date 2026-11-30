@@ -1,7 +1,7 @@
 {
  "schemaVersion": 5,
  "date": "2026-11-30",
- "updatedAt": "2026-11-30T07:49:31+09:00",
+ "updatedAt": "2026-11-30T12:16:37+09:00",
  "malls": [
   "카카오 톡딜",
   "쿠팡",
@@ -18,7 +18,7 @@
   "직접 검증",
   "hotdeal.wiki"
  ],
- "wikiUpdatedAt": "11.30 07:13",
+ "wikiUpdatedAt": "11.30 12:01",
  "deals": [
   {
    "id": "food-pork-neck-1kg-kakao",
@@ -38,7 +38,8 @@
     "톡딜 상품페이지 11/28 08:03 재확인: 정가 36,800원 · 톡딜가 21,900원 · 최대혜택가 16,010원 그대로(할인혜택 3중 동일) · 톡딜 기간 11/23 17:00~12/2 23:59",
     "톡딜 상품페이지 11/28 12:55 재확인: 정가 36,800원 · 톡딜가 21,900원 · 최대혜택가 16,010원 그대로(상품쿠폰 -800원 / 농축산물 5% -1,090원 / 농축산물 할인지원 20% -4,000원, 톡딜 11/23 17:00~12/2 23:59) · 스토어 표기 누적구매 3,195건·주문중 3,081건·리뷰 41건",
     "톡딜 상품페이지 11/29 08:06 확인: 정가 36,800원 · 톡딜가 21,900원 · 최대혜택가 16,010원 그대로(상품쿠폰 -800원/농축산물 5% -1,090원/농축산물 할인지원 20% -4,000원) · 톡딜 11/23 17:00~12/2 23:59 · 주문중 3,200건",
-    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 21,900원 그대로(톡딜 최대혜택 16,010원, 11/23 17:00~12/2 23:59 진행 중)"
+    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 21,900원 그대로(톡딜 최대혜택 16,010원, 11/23 17:00~12/2 23:59 진행 중)",
+    "카카오 스토어 상품페이지 11/30 12:24 확인: 정가 36,800 · 톡딜가 21,900 · 최대혜택가 16,010(상품쿠폰 -800 + 농축산물 5% -1,090 + 농축산물 할인지원 20% -4,000, 모두 D-3 잔액형) 그대로. 옵션 구이용/숯불용/수육용 각 21,900원 · 톡딜 11/23 17:00~12/2 23:59 · 무료배송(제주 4,000원) · 구매수량 제한"
    ],
    "saving": "쿠팡 최저 21,070원보다 5,060원(24%) 저렴 · 농축산물 지원금이 소진돼도 20,010원으로 1,060원 저렴",
    "shipping": "무료배송 · 평균 2일 이내 도착 · 톡딜 11/23 17:00 ~ 12/2 23:59",
@@ -75,7 +76,8 @@
     "톡딜 상품페이지 11/27 14:25 확인: 정가 35,000원 · 톡딜가 23,900원 · 최대혜택가 21,300원 (할인혜택: 상품 할인쿠폰 -1,000원 / 초톡딜 데일리 7% -1,600원)",
     "쿠팡 동일 상품 11/27 14:12 조회: 메가도스 비타민C 3000mg 300g(100포) 1개 26,900원 (리뷰 9만278건)",
     "톡딜 본사직영 · 리뷰 1,200건 · 누적판매 6만3,648건",
-    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 23,900원 그대로(톡딜 21,300원, 11/30 16:59 마감 — 오늘 마지막 날)"
+    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 23,900원 그대로(톡딜 21,300원, 11/30 16:59 마감 — 오늘 마지막 날)",
+    "카카오 스토어 상품페이지 11/30 12:19 확인: 정가 35,000 · 톡딜가 23,900 · 최대혜택가 21,300(상품쿠폰 -1,000 + 초톡딜 데일리 7% -1,600) 그대로. 톡딜 기간 11/23 17:00~11/30 16:59 · 남은시간 04:45 표시 · 무료배송 · 21시 이전 결제 시 오늘 출발"
    ],
    "saving": "쿠팡 26,900원보다 5,600원(21%) 저렴 · 쿠폰 없이 톡딜가 23,900원도 3,000원(11%) 저렴",
    "shipping": "무료배송 · 21:00 이전 결제 시 오늘 출발 · 톡딜 11/30 16:59 마감",
@@ -112,7 +114,8 @@
     "톡딜 상품페이지 11/27 14:03 확인: 33,300원 · 초톡딜 데일리 7% -2,330원 · 최대혜택가 30,970원 · 소비기한 2027-05-01 이후 · 무료배송",
     "쿠팡 11/27 14:15 조회 210g×36개: 오뚜기 든든쌀밥 34,480원(100g당 456원) · 오뚜기밥 골드퀸 39,960원 · 오뚜기 맛있는밥 41,890원",
     "쿠팡 오뚜기밥 흰밥 210g×60개 56,500원(1개당 942원) — 36개 환산 33,900원",
-    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 33,300원 그대로(톡딜 30,970원, 11/30 16:59 마감)"
+    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 33,300원 그대로(톡딜 30,970원, 11/30 16:59 마감)",
+    "카카오 스토어 상품페이지 11/30 12:21 확인: 정가 50,900 · 톡딜가 33,300 · 최대혜택가 30,970(초톡딜 7% -2,330) 그대로. 옵션 01 '오뚜기밥 210g×36개' 33,300원 판매중(품절 아님), 소비기한 2027-05-01 이후 · 톡딜 11/23 17:00~11/30 16:59 · 무료배송(제주 3,000원)"
    ],
    "saving": "쿠팡 최저 34,480원보다 3,510원(10%) 저렴 · 개당 860원 vs 쿠팡 60개들이 942원",
    "shipping": "무료배송 · 평균 2일 이내 도착 · 톡딜 11/30 16:59 마감",
@@ -150,7 +153,8 @@
     "쿠팡 동일 규격 11/27 14:02 조회: 나랑드사이다 제로 345ml×24개 11,970원(100ml당 145원) · 그린애플 24개 11,990원(28,321건 리뷰)",
     "톡딜 옵션: 오리지널/그린애플/파인애플 345ml 24입",
     "톡딜 상품페이지 11/29 07:59 확인: 정가 16,500원 · 톡딜가 12,000원 · 최대혜택가 11,160원(초톡딜 데일리 7% -840원) 그대로 · 톡딜 11/23 17:00~11/30 16:59",
-    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 12,000원 그대로(톡딜 11,160원)"
+    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 12,000원 그대로(톡딜 11,160원)",
+    "카카오 스토어 상품페이지 11/30 12:22 확인: 정가 16,500 · 톡딜가 12,000 · 최대혜택가 11,160(초톡딜 7% -840) 그대로. 옵션 '(캔) 345ml 24입 - 오리지널' 12,000원 판매중 · 3만원 이상 장바구니 10% 쿠폰 병행 안내 · 톡딜 11/23 17:00~11/30 16:59 · 무료배송(제주 5,000원)"
    ],
    "saving": "쿠팡 11,970원보다 810원(7%) 저렴 · 3만원 이상 장바구니 10% 쿠폰까지 쓰면 10,800원",
    "shipping": "무료배송 · 평균 2일 이내 도착 · 톡딜 11/30 16:59 마감",
@@ -187,7 +191,8 @@
     "톡딜 상품페이지 11/27 14:08 확인: 정가 66,000원 · 톡딜가 28,500원 · 할인쿠폰 2개 -3,850원 · 최대혜택가 24,650원 · 무료배송 · 평균 2일 이내(84%) · 톡딜 11/26 17:00~11/30 16:59",
     "쿠팡 11/27 14:18 조회: 대건명가 부산 돼지국밥 630g 6개 28,400원 · 부산식 돼지국밥 700g 6개 26,910원(100g당 641원) · 가마솥 한돈 돼지국밥 600g 8개 29,900원",
     "톡딜 리뷰 1,374건 · 누적구매 5만5,732건",
-    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 28,500원 그대로(톡딜 24,650원, 11/30 16:59 마감)"
+    "카카오 스토어 상품페이지 11/30 07:52 확인: 정상가 28,500원 그대로(톡딜 24,650원, 11/30 16:59 마감)",
+    "카카오 스토어 상품페이지 11/30 12:23 확인: 정가 66,000 · 톡딜가 28,500 · 최대혜택가 24,650(할인쿠폰 2개 -3,850) 그대로. 4개 옵션(돼지/순대/얼큰/3종혼합) 모두 28,500원 · 톡딜 11/26 17:00~11/30 16:59 · 무료배송·도서산간 불가 · 17시 이전 결제 시 12/1 도착"
    ],
    "saving": "쿠팡 같은 상품 28,400원보다 3,750원(13%) 저렴 · 100g당 652원은 쿠팡 700g 6팩(641원)과 같은 수준",
    "shipping": "무료배송 · 평균 2일 이내 도착 · 도서산간 배송불가 · 톡딜 11/30 16:59 마감",
@@ -1281,6 +1286,33 @@
    "shippingCost": 0
   },
   {
+   "id": "food-rice-saechengmu-10kg-kakao",
+   "category": "food",
+   "subCategory": "canned",
+   "mall": "카카오 톡딜",
+   "tag": "초톡딜 7% · 1kg당 2,865원",
+   "title": "2026년산 햅쌀 해남 땅끝햇살 수 새청무 10kg (산지직송)",
+   "price": 28650,
+   "priceText": "28,650원",
+   "unit": "1kg당 2,865원 (10kg)",
+   "was": "정가 38,900원 → 톡딜가 30,900원 → 상품 할인쿠폰 100원 + 초톡딜 데일리 7%(2,150원) = 28,650원",
+   "refs": [
+    "카카오 스토어 상품페이지 11/30 12:24 확인: 정가 38,900원 · 톡딜가 30,900원 · 최대혜택가 28,650원(상품 할인쿠폰 -100 + 초톡딜 데일리 7% -2,150) · 리뷰 659 · 식품 랭킹 8위 · 누적구매 33,349 · 톡딜 11/28 17:00~12/1 23:59",
+    "같은 상품 옵션 02(황산농협)는 35,900원 — 옵션 01(인수영농) 10kg 30,900원을 골라야 이 가격",
+    "SSG닷컴 쌀곳간 새청무 10kg 34,110원(11/30 07:47 확인)보다 5,460원 저렴 · 1kg당 2,865원은 2026년산 햅쌀 10kg 시세(3만원 초반~중반) 아래"
+   ],
+   "saving": "정가 38,900원보다 10,250원(26%) 저렴 · SSG 새청무 10kg 34,110원보다 5,460원(16%) 저렴",
+   "shipping": "무료배송 · 도서산간 배송불가 · 발송예정일 선택 · 톡딜 11/28 17:00 ~ 12/1 23:59",
+   "note": "2026년산 햅쌀 · 해남산지직송 · 10kg 한 포대 · 1kg당 2,865원",
+   "how_to": "'쿠폰 받기'로 상품 할인쿠폰 100원 + 초톡딜 데일리 7% 쿠폰(2,150원) 적용 = 28,650원. 초톡딜 쿠폰은 오늘(11/30)까지, 상품 쿠폰은 D-2",
+   "url": "https://store.kakao.com/6249/products/791541304",
+   "linkLabel": "카카오 톡딜에서 구매",
+   "linkType": "product",
+   "priceCondition": "톡딜 + 상품쿠폰 + 초톡딜 데일리 7% 쿠폰",
+   "shippingCost": 0,
+   "endsAt": "2026-12-01T23:59:00+09:00"
+  },
+  {
    "id": "wiki-toss-139507",
    "category": "food",
    "mall": "토스쇼핑",
@@ -1298,7 +1330,7 @@
     "diffPct": 15.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/176154607",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1332,7 +1364,7 @@
     "diffPct": 24.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/153146381",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1365,7 +1397,7 @@
     "diffPct": 10.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/101080007",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1380,39 +1412,6 @@
    "saving": "30일 평균 14,379원보다 1,509원(10.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": "정가 대비 -63%"
-  },
-  {
-   "id": "wiki-toss-1857243",
-   "category": "living",
-   "mall": "토스쇼핑",
-   "title": "기모 보온 니삭스, 색상 골고루, 6종, 1세트",
-   "price": 8160,
-   "priceText": "8,160원",
-   "priceHistory": {
-    "averagePrice": 9654,
-    "lowestPrice": 8160,
-    "highestPrice": 11900,
-    "days": 27,
-    "changes": 8,
-    "period": "30일",
-    "source": "hotdeal.wiki",
-    "diffPct": 15.0
-   },
-   "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
-   "url": "https://toss.shopping/t/214797751",
-   "linkLabel": "토스쇼핑에서 구매",
-   "linkType": "product",
-   "rating": 4.4,
-   "reviewCount": 2596,
-   "image": "https://hotdeal.wiki/media/product-images/ab/ab3f9abc5701c88b22ce7e85c4e0225e0fe7e9fca31fe2b68d1ba71355c55f93.webp",
-   "detailUrl": "https://hotdeal.wiki/product/1857243/%EA%B8%B0%EB%AA%A8-%EB%B3%B4%EC%98%A8-%EB%8B%88%EC%82%AD%EC%8A%A4-%EC%83%89%EC%83%81-%EA%B3%A8%EA%B3%A0%EB%A3%A8-6%EC%A2%85-1%EC%84%B8%ED%8A%B8/",
-   "originalPrice": 18900,
-   "discountRate": 56.8,
-   "was": "정가 18,900원 → 특가 8,160원",
-   "saving": "30일 평균 9,654원보다 1,494원(15.0%) 저렴",
-   "endsAt": "2026-12-01T00:00:00+09:00",
-   "tag": "정가 대비 -56%"
   },
   {
    "id": "wiki-toss-2837903",
@@ -1432,12 +1431,12 @@
     "diffPct": 2.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2701105409",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.3,
-   "reviewCount": 2595,
+   "reviewCount": 2612,
    "image": "https://hotdeal.wiki/media/product-images/ff/ff442f733b1aa770236ae86a7bef24663973c11bc906fd71ecd635127e4bc5c1.webp",
    "detailUrl": "https://hotdeal.wiki/product/2837903/%ED%94%84%EB%A1%9C%ED%94%84%EB%A3%BB-%ED%96%87-%EB%B6%80%EC%82%AC%EC%82%AC%EA%B3%BC-%EC%B5%9C%EB%8C%8015brix-5kg-1%EB%B0%95%EC%8A%A4/",
    "subCategory": "fresh",
@@ -1447,6 +1446,39 @@
    "saving": "30일 평균 12,290원보다 260원(2.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": "정가 대비 -84%"
+  },
+  {
+   "id": "wiki-toss-1857243",
+   "category": "living",
+   "mall": "토스쇼핑",
+   "title": "기모 보온 니삭스, 색상 골고루, 6종, 1세트",
+   "price": 8160,
+   "priceText": "8,160원",
+   "priceHistory": {
+    "averagePrice": 9654,
+    "lowestPrice": 8160,
+    "highestPrice": 11900,
+    "days": 27,
+    "changes": 8,
+    "period": "30일",
+    "source": "hotdeal.wiki",
+    "diffPct": 15.0
+   },
+   "source": "hotdeal.wiki",
+   "checkedAt": "11.30 12:01",
+   "url": "https://toss.shopping/t/214797751",
+   "linkLabel": "토스쇼핑에서 구매",
+   "linkType": "product",
+   "rating": 4.4,
+   "reviewCount": 2599,
+   "image": "https://hotdeal.wiki/media/product-images/ab/ab3f9abc5701c88b22ce7e85c4e0225e0fe7e9fca31fe2b68d1ba71355c55f93.webp",
+   "detailUrl": "https://hotdeal.wiki/product/1857243/%EA%B8%B0%EB%AA%A8-%EB%B3%B4%EC%98%A8-%EB%8B%88%EC%82%AD%EC%8A%A4-%EC%83%89%EC%83%81-%EA%B3%A8%EA%B3%A0%EB%A3%A8-6%EC%A2%85-1%EC%84%B8%ED%8A%B8/",
+   "originalPrice": 18900,
+   "discountRate": 56.8,
+   "was": "정가 18,900원 → 특가 8,160원",
+   "saving": "30일 평균 9,654원보다 1,494원(15.0%) 저렴",
+   "endsAt": "2026-12-01T00:00:00+09:00",
+   "tag": "정가 대비 -56%"
   },
   {
    "id": "wiki-toss-83889",
@@ -1466,7 +1498,7 @@
     "diffPct": 13.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/37717745",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1499,7 +1531,7 @@
     "diffPct": 6.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/160979063",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1532,7 +1564,7 @@
     "diffPct": 16.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/67384951",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1566,7 +1598,7 @@
     "diffPct": 12.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2668523903",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1581,39 +1613,6 @@
    "saving": "30일 평균 10,580원보다 1,230원(12.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": "정가 대비 -70%"
-  },
-  {
-   "id": "wiki-toss-62335",
-   "category": "living",
-   "mall": "토스쇼핑",
-   "title": "광천김 곱창 도시락김, 5g, 27봉",
-   "price": 8900,
-   "priceText": "8,900원",
-   "priceHistory": {
-    "averagePrice": 11977,
-    "lowestPrice": 8900,
-    "highestPrice": 15200,
-    "days": 7,
-    "changes": 4,
-    "period": "30일",
-    "source": "hotdeal.wiki",
-    "diffPct": 26.0
-   },
-   "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
-   "url": "https://toss.shopping/t/54630459",
-   "linkLabel": "토스쇼핑에서 구매",
-   "linkType": "product",
-   "rating": 4.7,
-   "reviewCount": 1913,
-   "image": "https://hotdeal.wiki/media/product-images/94/94dd9d3b3dd106162cb9f86432435cebb332394ab5f9a4047f2d05a15892b9a0.webp",
-   "detailUrl": "https://hotdeal.wiki/product/62335/%EA%B4%91%EC%B2%9C%EA%B9%80-%EA%B3%B1%EC%B0%BD-%EB%8F%84%EC%8B%9C%EB%9D%BD%EA%B9%80-5g-27%EB%B4%89/",
-   "originalPrice": 20900,
-   "discountRate": 57.4,
-   "was": "정가 20,900원 → 특가 8,900원",
-   "saving": "30일 평균 11,977원보다 3,077원(26.0%) 저렴",
-   "endsAt": "2026-12-01T00:00:00+09:00",
-   "tag": "평균 대비 -26%"
   },
   {
    "id": "wiki-toss-413129",
@@ -1633,7 +1632,7 @@
     "diffPct": 29.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/114436403",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1667,7 +1666,7 @@
     "diffPct": 14.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/70929501",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1700,7 +1699,7 @@
     "diffPct": 25.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/98839025",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1734,7 +1733,7 @@
     "diffPct": 17.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2570944735",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1768,7 +1767,7 @@
     "diffPct": 18.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2455012615",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1802,7 +1801,7 @@
     "diffPct": 31.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/313883389",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1836,7 +1835,7 @@
     "diffPct": 19.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/745329189",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1870,12 +1869,12 @@
     "diffPct": 13.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2663034217",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.3,
-   "reviewCount": 992,
+   "reviewCount": 995,
    "image": "https://hotdeal.wiki/media/product-images/34/34c07b0f0c9d66709a1347e2a965e163c82ac0f151aa7510e2283c58333de7e4.webp",
    "detailUrl": "https://hotdeal.wiki/product/1708717/%EC%95%84%EC%B9%A8%EC%97%90%EC%A2%8B%EC%9D%80%EB%B9%B5-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B0%80-%ED%86%B5%EB%B0%80%EC%8B%9D%EB%B9%B5-630g-1%EA%B0%9C/",
    "subCategory": "fresh",
@@ -1904,7 +1903,7 @@
     "diffPct": 27.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/219655597",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1937,7 +1936,7 @@
     "diffPct": 33.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/414514483",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -1970,7 +1969,7 @@
     "diffPct": 27.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2612353655",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2003,7 +2002,7 @@
     "diffPct": 18.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2669835539",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2036,7 +2035,7 @@
     "diffPct": 8.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/101094331",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2070,7 +2069,7 @@
     "diffPct": 19.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/36920539",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2104,12 +2103,12 @@
     "diffPct": 7.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2236610149",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.5,
-   "reviewCount": 654,
+   "reviewCount": 655,
    "image": "https://hotdeal.wiki/media/product-images/08/08e2faacdf7d0bd66727957ac9ab278fd7727623a11c438f4a1050399a00a62c.webp",
    "detailUrl": "https://hotdeal.wiki/product/64009/%EB%A7%A5%EC%8A%A4%EC%95%A4%EB%A7%A5%EC%8A%A4-%EB%83%89%EB%8F%99%EB%B0%A5-%EC%86%8C%EB%B6%84-%EB%B0%80%ED%8F%90%EC%9A%A9%EA%B8%B0-350ml-%EB%B2%A0%EC%9D%B4%EC%A7%80-%EA%B7%B8%EB%A6%B0-8%EA%B0%9C/",
    "subCategory": "frozen",
@@ -2138,12 +2137,12 @@
     "diffPct": 8.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2662688687",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.2,
-   "reviewCount": 608,
+   "reviewCount": 610,
    "image": "https://hotdeal.wiki/media/product-images/cc/cc08f53b9d65eeb3c0b709c29e54db0fc338691b2b88e4938a45d76cbdbc4bd5.webp",
    "detailUrl": "https://hotdeal.wiki/product/1584533/%EC%88%AF%EB%B6%88-%EB%AC%B4%EB%BC%88%EB%8B%AD%EB%B0%9C-150g-6%EA%B0%9C/",
    "subCategory": "fresh",
@@ -2172,12 +2171,12 @@
     "diffPct": 15.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/698855185",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.5,
-   "reviewCount": 605,
+   "reviewCount": 606,
    "image": "https://hotdeal.wiki/media/product-images/24/2426a7f1e4fdbc235e02d6e6ceb9b45b53334ad188e86949f9eeed49ff357ad8.webp",
    "detailUrl": "https://hotdeal.wiki/product/2628116/%EB%98%90%EC%B9%98%EB%84%A4%EB%86%8D%EC%82%B0-%EA%B5%AD%EB%82%B4%EC%82%B0-%ED%9D%99%EB%8B%B9%EA%B7%BC-%EC%A4%91-5kg-1%EB%B0%95%EC%8A%A4/",
    "subCategory": "fresh",
@@ -2187,39 +2186,6 @@
    "saving": "30일 평균 15,089원보다 2,249원(15.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": "정가 대비 -54%"
-  },
-  {
-   "id": "wiki-toss-394195",
-   "category": "living",
-   "mall": "토스쇼핑",
-   "title": "ACRO 스마트 디지털 체중계, ibody-100, 화이트, 1개",
-   "price": 12320,
-   "priceText": "12,320원",
-   "priceHistory": {
-    "averagePrice": 13850,
-    "lowestPrice": 12320,
-    "highestPrice": 14900,
-    "days": 7,
-    "changes": 4,
-    "period": "30일",
-    "source": "hotdeal.wiki",
-    "diffPct": 11.0
-   },
-   "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
-   "url": "https://toss.shopping/t/12523503",
-   "linkLabel": "토스쇼핑에서 구매",
-   "linkType": "product",
-   "rating": 4.6,
-   "reviewCount": 553,
-   "image": "https://hotdeal.wiki/media/product-images/31/31af58d9de8a1e35983ba860f22f37fe6e5557c59a8fd031c68a397e03cd3d14.webp",
-   "detailUrl": "https://hotdeal.wiki/product/394195/acro-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EC%A7%80%ED%84%B8-%EC%B2%B4%EC%A4%91%EA%B3%84-ibody-100-%ED%99%94%EC%9D%B4%ED%8A%B8-1%EA%B0%9C/",
-   "originalPrice": 34900,
-   "discountRate": 64.7,
-   "was": "정가 34,900원 → 특가 12,320원",
-   "saving": "30일 평균 13,850원보다 1,530원(11.0%) 저렴",
-   "endsAt": "2026-12-01T00:00:00+09:00",
-   "tag": "정가 대비 -64%"
   },
   {
    "id": "wiki-toss-1272705",
@@ -2239,7 +2205,7 @@
     "diffPct": 9.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/100688823",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2273,7 +2239,7 @@
     "diffPct": 17.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/694549839",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2288,39 +2254,6 @@
    "saving": "30일 평균 19,775원보다 3,325원(17.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": null
-  },
-  {
-   "id": "wiki-toss-2868606",
-   "category": "living",
-   "mall": "토스쇼핑",
-   "title": "한일의료기 전기요, 펭귄과 곰, 대형(135x180cm), 1개",
-   "price": 24920,
-   "priceText": "24,920원",
-   "priceHistory": {
-    "averagePrice": 29432,
-    "lowestPrice": 22920,
-    "highestPrice": 32571,
-    "days": 7,
-    "changes": 3,
-    "period": "30일",
-    "source": "hotdeal.wiki",
-    "diffPct": 15.0
-   },
-   "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
-   "url": "https://toss.shopping/t/82768445",
-   "linkLabel": "토스쇼핑에서 구매",
-   "linkType": "product",
-   "rating": 4.5,
-   "reviewCount": 431,
-   "image": "https://hotdeal.wiki/media/product-images/06/061ec73794e91a9710e7f36a0af1476f9fbc6700141654514dcf21de56f0e2ff.webp",
-   "detailUrl": "https://hotdeal.wiki/product/2868606/%ED%95%9C%EC%9D%BC%EC%9D%98%EB%A3%8C%EA%B8%B0-%EC%A0%84%EA%B8%B0%EC%9A%94-%ED%8E%AD%EA%B7%84%EA%B3%BC-%EA%B3%B0-%EB%8C%80%ED%98%95-135x180cm-1%EA%B0%9C/",
-   "originalPrice": 61900,
-   "discountRate": 59.7,
-   "was": "정가 61,900원 → 특가 24,920원",
-   "saving": "30일 평균 29,432원보다 4,512원(15.0%) 저렴",
-   "endsAt": "2026-12-01T00:00:00+09:00",
-   "tag": "정가 대비 -59%"
   },
   {
    "id": "wiki-toss-2837839",
@@ -2340,12 +2273,12 @@
     "diffPct": 12.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2582293749",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.6,
-   "reviewCount": 428,
+   "reviewCount": 431,
    "image": "https://hotdeal.wiki/media/product-images/07/07b9ee3b60c9453b769c46f41435f09a95e4d428322305b1f4422d93abc064ab.webp",
    "detailUrl": "https://hotdeal.wiki/product/2837839/%EB%B0%B0%EC%8A%A4%ED%82%A8%EB%9D%BC%EB%B9%88%EC%8A%A4-%EB%B0%80%ED%82%A4-%EB%93%9C%EB%A7%81%ED%81%AC-%EC%95%84%EB%AA%AC%EB%93%9C%EB%B4%89%EB%B4%89-300ml-10%EA%B0%9C/",
    "originalPrice": 29000,
@@ -2354,6 +2287,39 @@
    "saving": "30일 평균 10,836원보다 1,336원(12.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": "정가 대비 -67%"
+  },
+  {
+   "id": "wiki-toss-2868606",
+   "category": "living",
+   "mall": "토스쇼핑",
+   "title": "한일의료기 전기요, 펭귄과 곰, 대형(135x180cm), 1개",
+   "price": 24920,
+   "priceText": "24,920원",
+   "priceHistory": {
+    "averagePrice": 29432,
+    "lowestPrice": 22920,
+    "highestPrice": 32571,
+    "days": 7,
+    "changes": 3,
+    "period": "30일",
+    "source": "hotdeal.wiki",
+    "diffPct": 15.0
+   },
+   "source": "hotdeal.wiki",
+   "checkedAt": "11.30 12:01",
+   "url": "https://toss.shopping/t/82768445",
+   "linkLabel": "토스쇼핑에서 구매",
+   "linkType": "product",
+   "rating": 4.5,
+   "reviewCount": 431,
+   "image": "https://hotdeal.wiki/media/product-images/06/061ec73794e91a9710e7f36a0af1476f9fbc6700141654514dcf21de56f0e2ff.webp",
+   "detailUrl": "https://hotdeal.wiki/product/2868606/%ED%95%9C%EC%9D%BC%EC%9D%98%EB%A3%8C%EA%B8%B0-%EC%A0%84%EA%B8%B0%EC%9A%94-%ED%8E%AD%EA%B7%84%EA%B3%BC-%EA%B3%B0-%EB%8C%80%ED%98%95-135x180cm-1%EA%B0%9C/",
+   "originalPrice": 61900,
+   "discountRate": 59.7,
+   "was": "정가 61,900원 → 특가 24,920원",
+   "saving": "30일 평균 29,432원보다 4,512원(15.0%) 저렴",
+   "endsAt": "2026-12-01T00:00:00+09:00",
+   "tag": "정가 대비 -59%"
   },
   {
    "id": "wiki-toss-3016076",
@@ -2373,12 +2339,12 @@
     "diffPct": 15.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2649194865",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.4,
-   "reviewCount": 427,
+   "reviewCount": 428,
    "image": "https://hotdeal.wiki/media/product-images/0e/0e7207f3d36c9cf5bf9e7881e1185978e6c20ac18f7a39b1d7076074a0bc21b7.webp",
    "detailUrl": "https://hotdeal.wiki/product/3016076/%EC%9D%B8%EC%A0%9D%ED%8B%B0%EC%96%B4-%EB%A6%AC%EB%B2%84%EC%8A%A4-%EC%97%90%EC%9D%B4%EC%A7%95-pdrn-%EB%93%80%EC%96%BC-%EC%BA%A1%EC%8A%90-%EC%95%B0%ED%94%8C-%EC%A0%A4-50ml-1%EA%B0%9C/",
    "originalPrice": 99000,
@@ -2406,12 +2372,12 @@
     "diffPct": 32.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2427756971",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.7,
-   "reviewCount": 407,
+   "reviewCount": 408,
    "image": "https://hotdeal.wiki/media/product-images/51/51737a5971260e92c8db581fa4832b9e5e3d5a82ee54ea09fa88b26cba3e741e.webp",
    "detailUrl": "https://hotdeal.wiki/product/1080911/%EC%82%BC%EC%A7%84%EC%96%B4%EB%AC%B5-7%EA%B0%80%EC%A7%80-%EB%AA%A8%EB%93%AC%EC%96%B4%EB%AC%B5-%EB%83%89%EB%8F%99-416g-3%EA%B0%9C/",
    "subCategory": "frozen",
@@ -2421,39 +2387,6 @@
    "saving": "30일 평균 17,589원보다 5,689원(32.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": "평균 대비 -32%"
-  },
-  {
-   "id": "wiki-toss-2014314",
-   "category": "living",
-   "mall": "토스쇼핑",
-   "title": "세플로 안쪽틈새 변기청소솔, 그레이, 2개",
-   "price": 4430,
-   "priceText": "4,430원",
-   "priceHistory": {
-    "averagePrice": 5722,
-    "lowestPrice": 4430,
-    "highestPrice": 6500,
-    "days": 6,
-    "changes": 4,
-    "period": "30일",
-    "source": "hotdeal.wiki",
-    "diffPct": 23.0
-   },
-   "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
-   "url": "https://toss.shopping/t/2664738089",
-   "linkLabel": "토스쇼핑에서 구매",
-   "linkType": "product",
-   "rating": 4.3,
-   "reviewCount": 380,
-   "image": "https://hotdeal.wiki/media/product-images/f1/f16ef01715787b0208f017d1a944d5302f5c6bf76af6efbe802ad39f9076693f.webp",
-   "detailUrl": "https://hotdeal.wiki/product/2014314/%EC%84%B8%ED%94%8C%EB%A1%9C-%EC%95%88%EC%AA%BD%ED%8B%88%EC%83%88-%EB%B3%80%EA%B8%B0%EC%B2%AD%EC%86%8C%EC%86%94-%EA%B7%B8%EB%A0%88%EC%9D%B4-2%EA%B0%9C/",
-   "originalPrice": 11900,
-   "discountRate": 62.8,
-   "was": "정가 11,900원 → 특가 4,430원",
-   "saving": "30일 평균 5,722원보다 1,292원(23.0%) 저렴",
-   "endsAt": "2026-12-01T00:00:00+09:00",
-   "tag": "평균 대비 -23%"
   },
   {
    "id": "wiki-toss-38787",
@@ -2473,7 +2406,7 @@
     "diffPct": 9.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2223845313",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2507,7 +2440,7 @@
     "diffPct": 6.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/561796609",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2540,7 +2473,7 @@
     "diffPct": 14.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2187708457",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2574,7 +2507,7 @@
     "diffPct": 18.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2637317607",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2588,6 +2521,39 @@
    "saving": "30일 평균 23,322원보다 4,312원(18.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": "정가 대비 -54%"
+  },
+  {
+   "id": "wiki-toss-1422560",
+   "category": "style",
+   "mall": "토스쇼핑",
+   "title": "글루타치온 핑크 톤업 쌩얼크림, 50ml, 1+1 구성, 총 2개",
+   "price": 8980,
+   "priceText": "8,980원",
+   "priceHistory": {
+    "averagePrice": 9745,
+    "lowestPrice": 8980,
+    "highestPrice": 9900,
+    "days": 6,
+    "changes": 3,
+    "period": "30일",
+    "source": "hotdeal.wiki",
+    "diffPct": 8.0
+   },
+   "source": "hotdeal.wiki",
+   "checkedAt": "11.30 12:01",
+   "url": "https://toss.shopping/t/1283455509",
+   "linkLabel": "토스쇼핑에서 구매",
+   "linkType": "product",
+   "rating": 4.4,
+   "reviewCount": 330,
+   "image": "https://hotdeal.wiki/media/product-images/13/13c5c7517b6d82d6a664c60673779813c899607091c2348c3bc6a1b090fc07cb.webp",
+   "detailUrl": "https://hotdeal.wiki/product/1422560/%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%ED%95%91%ED%81%AC-%ED%86%A4%EC%97%85-%EC%8C%A9%EC%96%BC%ED%81%AC%EB%A6%BC-50ml-1-1-%EA%B5%AC%EC%84%B1-%EC%B4%9D-2%EA%B0%9C/",
+   "originalPrice": 110000,
+   "discountRate": 91.8,
+   "was": "정가 110,000원 → 특가 8,980원",
+   "saving": "30일 평균 9,745원보다 765원(8.0%) 저렴",
+   "endsAt": "2026-12-01T00:00:00+09:00",
+   "tag": "정가 대비 -91%"
   },
   {
    "id": "wiki-toss-863743",
@@ -2607,7 +2573,7 @@
     "diffPct": 16.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/1016665553",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2641,7 +2607,7 @@
     "diffPct": 16.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/172309775",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2674,7 +2640,7 @@
     "diffPct": 8.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/101094321",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2708,7 +2674,7 @@
     "diffPct": 6.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2194122209",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2722,39 +2688,6 @@
    "saving": "30일 평균 18,704원보다 1,094원(6.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": null
-  },
-  {
-   "id": "wiki-toss-647490",
-   "category": "kitchen",
-   "mall": "토스쇼핑",
-   "title": "칼로쿡 IH 스텐 올인원 튀김냄비 6p, 1세트",
-   "price": 14910,
-   "priceText": "14,910원",
-   "priceHistory": {
-    "averagePrice": 18702,
-    "lowestPrice": 14910,
-    "highestPrice": 19900,
-    "days": 6,
-    "changes": 2,
-    "period": "30일",
-    "source": "hotdeal.wiki",
-    "diffPct": 20.0
-   },
-   "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
-   "url": "https://toss.shopping/t/1668554297",
-   "linkLabel": "토스쇼핑에서 구매",
-   "linkType": "product",
-   "rating": 4.6,
-   "reviewCount": 284,
-   "image": "https://hotdeal.wiki/media/product-images/b0/b06bbf3f11061d326c037ecf668cd164a46aa3d4f92cb9d4cce033b1e0398a7d.webp",
-   "detailUrl": "https://hotdeal.wiki/product/647490/%EC%B9%BC%EB%A1%9C%EC%BF%A1-ih-%EC%8A%A4%ED%85%90-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%8A%80%EA%B9%80%EB%83%84%EB%B9%84-6p-1%EC%84%B8%ED%8A%B8/",
-   "originalPrice": 49900,
-   "discountRate": 70.1,
-   "was": "정가 49,900원 → 특가 14,910원",
-   "saving": "30일 평균 18,702원보다 3,792원(20.0%) 저렴",
-   "endsAt": "2026-12-01T00:00:00+09:00",
-   "tag": "평균 대비 -20%"
   },
   {
    "id": "wiki-toss-1904872",
@@ -2774,7 +2707,7 @@
     "diffPct": 12.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/180144109",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2808,7 +2741,7 @@
     "diffPct": 4.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/72313299",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2842,7 +2775,7 @@
     "diffPct": 10.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2339426015",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2876,7 +2809,7 @@
     "diffPct": 11.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/93980539",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2909,7 +2842,7 @@
     "diffPct": 21.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/260671053",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -2942,12 +2875,12 @@
     "diffPct": 9.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2338119127",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.4,
-   "reviewCount": 236,
+   "reviewCount": 237,
    "image": "https://hotdeal.wiki/media/product-images/0d/0d6bb91a4dcded0bb40fec98da8d48294a32d80f9fb829dc96eeab5a242b3083.webp",
    "detailUrl": "https://hotdeal.wiki/product/2043461/%ED%95%98%EC%9D%B4%EB%A1%9C-%EB%B9%85%EC%8A%A4%ED%85%90-%EC%A7%A4%EC%88%9C%EC%9D%B4-1%EA%B0%9C/",
    "originalPrice": 59900,
@@ -2956,40 +2889,6 @@
    "saving": "30일 평균 30,106원보다 2,796원(9.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
    "tag": "정가 대비 -54%"
-  },
-  {
-   "id": "wiki-toss-2837866",
-   "category": "food",
-   "mall": "토스쇼핑",
-   "title": "산과들에 다크초콜릿해바라기씨, 30봉, 1세트",
-   "price": 11790,
-   "priceText": "11,790원",
-   "priceHistory": {
-    "averagePrice": 13200,
-    "lowestPrice": 11790,
-    "highestPrice": 13770,
-    "days": 5,
-    "changes": 2,
-    "period": "30일",
-    "source": "hotdeal.wiki",
-    "diffPct": 11.0
-   },
-   "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
-   "url": "https://toss.shopping/t/279240487",
-   "linkLabel": "토스쇼핑에서 구매",
-   "linkType": "product",
-   "rating": 4.7,
-   "reviewCount": 221,
-   "image": "https://hotdeal.wiki/media/product-images/24/2403ec270e722da6d2c4549406c186816476031e581d1e74459df14ee698912b.webp",
-   "detailUrl": "https://hotdeal.wiki/product/2837866/%EC%82%B0%EA%B3%BC%EB%93%A4%EC%97%90-%EB%8B%A4%ED%81%AC%EC%B4%88%EC%BD%9C%EB%A6%BF%ED%95%B4%EB%B0%94%EB%9D%BC%EA%B8%B0%EC%94%A8-30%EB%B4%89-1%EC%84%B8%ED%8A%B8/",
-   "subCategory": "canned",
-   "originalPrice": 19800,
-   "discountRate": 40.5,
-   "was": "정가 19,800원 → 특가 11,790원",
-   "saving": "30일 평균 13,200원보다 1,410원(11.0%) 저렴",
-   "endsAt": "2026-12-01T00:00:00+09:00",
-   "tag": "정가 대비 -40%"
   },
   {
    "id": "wiki-toss-1519415",
@@ -3009,7 +2908,7 @@
     "diffPct": 13.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/21073121",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3042,12 +2941,12 @@
     "diffPct": 18.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/162174573",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.7,
-   "reviewCount": 195,
+   "reviewCount": 196,
    "image": "https://hotdeal.wiki/media/product-images/8e/8e3427468582e86f4ffd9460a300cd30f99a06d08c27a3c3ac82add455c91999.webp",
    "detailUrl": "https://hotdeal.wiki/product/2837664/%EB%B9%8C%ED%8A%B8%EB%A3%A8-%EC%A7%84%ED%95%9C-%EB%B3%B4%EB%A6%AC%EC%B0%A8-%EC%A7%84%EC%95%A1-%EC%9B%90%EC%95%A1-1kg-1%EA%B0%9C/",
    "subCategory": "fresh",
@@ -3076,7 +2975,7 @@
     "diffPct": 31.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/856515053",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3109,7 +3008,7 @@
     "diffPct": 15.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/1278987983",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3143,7 +3042,7 @@
     "diffPct": 12.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/292896125",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3176,12 +3075,12 @@
     "diffPct": 24.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/1384669677",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
    "rating": 4.4,
-   "reviewCount": 131,
+   "reviewCount": 132,
    "image": "https://hotdeal.wiki/media/product-images/4f/4f612d151771139dd14d8a7f0997bd25e64e2799427f0dc8d0714ee3a090d0c9.webp",
    "detailUrl": "https://hotdeal.wiki/product/2415317/%EB%8B%88%ED%8A%B8%EB%A6%B4-%EC%9E%A5%EA%B0%91-%EB%B8%94%EB%A3%A8-%EC%A4%91-100%EB%A7%A4-1%EA%B0%9C/",
    "originalPrice": 12900,
@@ -3209,7 +3108,7 @@
     "diffPct": 12.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/1045275613",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3230,20 +3129,20 @@
    "category": "food",
    "mall": "토스쇼핑",
    "title": "청년떡방 쑥설기, 2kg, 1개",
-   "price": 17200,
-   "priceText": "17,200원",
+   "price": 16800,
+   "priceText": "16,800원",
    "priceHistory": {
-    "averagePrice": 19720,
-    "lowestPrice": 17200,
+    "averagePrice": 19640,
+    "lowestPrice": 16800,
     "highestPrice": 21800,
     "days": 5,
     "changes": 3,
     "period": "30일",
     "source": "hotdeal.wiki",
-    "diffPct": 13.0
+    "diffPct": 14.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/941027469",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3253,11 +3152,11 @@
    "detailUrl": "https://hotdeal.wiki/product/2628146/%EC%B2%AD%EB%85%84%EB%96%A1%EB%B0%A9-%EC%91%A5%EC%84%A4%EA%B8%B0-2kg-1%EA%B0%9C/",
    "subCategory": "fresh",
    "originalPrice": 29900,
-   "discountRate": 42.5,
-   "was": "정가 29,900원 → 특가 17,200원",
-   "saving": "30일 평균 19,720원보다 2,520원(13.0%) 저렴",
+   "discountRate": 43.8,
+   "was": "정가 29,900원 → 특가 16,800원",
+   "saving": "30일 평균 19,640원보다 2,840원(14.0%) 저렴",
    "endsAt": "2026-12-01T00:00:00+09:00",
-   "tag": "정가 대비 -42%"
+   "tag": "정가 대비 -43%"
   },
   {
    "id": "wiki-toss-2597557",
@@ -3277,7 +3176,7 @@
     "diffPct": 20.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/865836147",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3310,7 +3209,7 @@
     "diffPct": 9.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/12833895",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3343,7 +3242,7 @@
     "diffPct": 7.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2529581005",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3377,7 +3276,7 @@
     "diffPct": 11.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/24061437",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3410,7 +3309,7 @@
     "diffPct": 21.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/1661286237",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3444,7 +3343,7 @@
     "diffPct": 17.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/135073875",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3477,7 +3376,7 @@
     "diffPct": 16.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/174640661",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3510,7 +3409,7 @@
     "diffPct": 24.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2614219551",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3543,7 +3442,7 @@
     "diffPct": 7.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/400823225",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3577,7 +3476,7 @@
     "diffPct": 25.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/486618353",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3611,7 +3510,7 @@
     "diffPct": 7.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2658005331",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3645,7 +3544,7 @@
     "diffPct": 9.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/209216809",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3679,7 +3578,7 @@
     "diffPct": 32.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2667963087",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3712,7 +3611,7 @@
     "diffPct": 16.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/157122523",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3745,7 +3644,7 @@
     "diffPct": 14.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2670706445",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3778,7 +3677,7 @@
     "diffPct": 14.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/204548251",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3811,7 +3710,7 @@
     "diffPct": 20.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2188592667",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3845,7 +3744,7 @@
     "diffPct": 35.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/1980366831",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3878,7 +3777,7 @@
     "diffPct": 6.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/2571018553",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3911,7 +3810,7 @@
     "diffPct": 4.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/101961693",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3944,7 +3843,7 @@
     "diffPct": 25.0
    },
    "source": "hotdeal.wiki",
-   "checkedAt": "11.30 07:13",
+   "checkedAt": "11.30 12:01",
    "url": "https://toss.shopping/t/1123936943",
    "linkLabel": "토스쇼핑에서 구매",
    "linkType": "product",
@@ -3962,16 +3861,22 @@
  ],
  "mallChecks": [
   {
-   "mall": "쿠팡",
+   "mall": "hotdeal.wiki",
    "status": "특가 발견",
-   "checkedAt": "2026-11-30T07:43:00+09:00",
-   "note": "골드박스 '오늘의 특가' 8건 확인 — 코카콜라 오리지널 900ml×6 7,590원(62%)·코멧 유아 아기물티슈 50g 100매×10 9,890원(45%)을 신규 등록. 깨끗한나라 순수 프리미엄 30m×30롤 16,920원은 등록된 코멧 순백 3겹 30롤 11,990원(hotdeal.wiki 30일 평균 15,740원)보다 비싸 제외, 탐사 포켓 핫팩 90g×50 13,990원(개당 280원)은 토스쇼핑 내손에 핫팩 90g 40개 11,200원(개당 280원)과 동일 단가라 제외, 자연애찬 유정란 30구 13,350원은 쿠팡 대란 30구 7,880원대보다 비싸 제외. 등록 딜 중 뒷다리 불고기 4,900·다짐육 4,310·닭다리살 5,810 3건은 상품페이지에서 오늘 재확인(변동 없음), 나머지는 11/29 12:24 확인가 유지."
+   "checkedAt": "2026-11-30T12:15:00+09:00",
+   "note": "12:01 업데이트분 202건을 새로 받아 상세(30일 가격 기록)까지 수집. 30일 평균가보다 싼 76건을 웹앱에 반영하고 126건은 제외(평균가보다 비쌈·특가 종료·품목 제외·평균 이하 평점). 대표 신규: 코멧 순백 3겹 화장지 30롤 11,990원(30일 평균 15,740원 대비 -24%), 광식이 농장 완숙 토마토 2kg 4,090원(-21%), 토레타 500ml 24개 14,200원(-16%), 미국산 구운땅콩 1kg 10,080원(-31%)."
   },
   {
    "mall": "카카오 톡딜",
    "status": "특가 발견",
-   "checkedAt": "2026-11-30T07:52:00+09:00",
-   "note": "등록 5건 상품페이지 정상가 전부 동일(목살 21,900·메가도스C 23,900·오뚜기밥 33,300·나랑드사이더 12,000·대건명가 국밥 28,500). 톡딜 할인가는 로그인·앱 적용이라 웹 정적 페이지에는 안 나와 11/29 12:22 확인가 유지. 메가도스C 21,300원·오뚜기밥 30,970원·대건명가 국밥 24,650원은 오늘 16:59 마감(오늘 마지막 날)."
+   "checkedAt": "2026-11-30T12:24:00+09:00",
+   "note": "등록 5건 상품페이지를 직접 열어 정가·톡딜가·최대혜택가 확인 — 모두 그대로 판매 중(목살 21,900→16,010, 메가도스C 23,900→21,300, 오뚜기밥 33,300→30,970, 나랑드사이더 12,000→11,160, 대건명가 국밥 28,500→24,650). 이 중 메가도스C·오뚜기밥·나랑드사이더·대건명가 국밥 4건은 오늘 16:59 마감(초톡딜 데일리 7% 쿠폰도 오늘까지). 신규로 해남 땅끝햇살 새청무 10kg 30,900→28,650원(1kg당 2,865원) 등록. 제주 흑돼지 9,900원~, 국산 포기김치 10kg 28,900원, 해남 절임배추 20kg 35,900원 등은 동일 규격 시세 대조를 마치지 못해 보류."
+  },
+  {
+   "mall": "쿠팡",
+   "status": "확인했으나 해당 특가 없음",
+   "checkedAt": "2026-11-30T12:23:00+09:00",
+   "note": "골드박스 주소가 프로모션 페이지로 넘어가고 상품 목록이 본문에 렌더링되지 않아 점심 신규 특가를 읽지 못함(아침 07:43 확인분 유지). 아침에 등록한 코카콜라 900ml×6 7,590원·코멧 아기물티슈 100매×10 9,890원은 12/1 06:52 마감으로 아직 유효."
   },
   {
    "mall": "지마켓",
@@ -4016,7 +3921,7 @@
    "note": "네이버플러스 스토어 홈이 오늘은 로그인 없이 열림 — 오늘끝딜에 훈장골 갈비명가 양념 돼지왕구이 2kg 31,900원(55%)·낭만부부 치즈 떡볶이 500g×2봉 13,900원(26%, 3시간 남음)·바르닭 닭가슴살 1팩 1,600원·산지도매센타 구운란 30구+30구 ~73%가 걸려 있으나, 상품페이지에서 옵션·배송비 포함 실결제가와 시세 대조를 마치지 못해 오늘은 등록하지 않음(다음 실행에서 이어서 확인)."
   }
  ],
- "checkedAt": "2026-11-30T07:58:00+09:00",
+ "checkedAt": "2026-11-30T12:25:00+09:00",
  "removedDeals": [
   {
    "id": "fashion-uniqlo-pufftech-jacket-479755",
