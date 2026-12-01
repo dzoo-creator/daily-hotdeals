@@ -40,4 +40,5 @@
 - 오늘의집·컬리·지마켓: 이번 실행에서 직접 재확인 안 함(12/01 확인가 유지, 지마켓은 11/30~12/01 봇 차단 2회).
 
 ## 결과
-- 총 123건(직접 검증 38 + wiki 85), 커밋 (아래), 라이브 200 확인.
+- 총 123건(직접 검증 38 + wiki 85), 커밋 `f249e87`, 라이브 `https://dzoo-creator.github.io/daily-hotdeals/` 200 · `deals.json` updatedAt 2026-12-02T07:43:18+09:00 확인.
+- 대표 이미지: downloads/deals-2026-12-02/ (webapp-1202-123deals.png · somak-tissue-60roll-18800.png · tivine-peanutbutter-450x2-13860.png).
