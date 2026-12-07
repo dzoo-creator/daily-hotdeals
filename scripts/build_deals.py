@@ -75,22 +75,46 @@ CATEGORY_MAP = {
 }
 
 
-# 공개 웹앱에 들어가면 안 되는 표현은 저장소 바깥의 비공개 차단 목록에서 읽는다.
+# Public rules describe shapes, never real names or family-specific terms.
 PRIVATE_GUARD_FILE = os.path.join(os.path.dirname(ROOT), ".private", "hotdeal-blocklist.txt")
+PERSONAL_BLOCK_PATTERNS = (
+    r"(?<![\d-])01[016789][ .-]?\d{3,4}[ .-]?\d{4}(?!\d)",
+    r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b",
+    r"\d{1,3}\s*(?:개월|살)\s*인\s+[가-힣]{2,12}(?:에게|이는|은|는)(?=\s|[,.!?·]|$)",
+    r"(?:우리\s*(?:아이|아기|딸|아들)|(?:아이|아기|딸|아들)(?:의)?\s*(?:이름|별명|월령))"
+    r"\s*(?::|은|는|이|가)\s*[가-힣0-9]{2,12}",
+    r"(?:생년월일|출생일|생일)\s*[:：]\s*\d{2,4}\s*[./년-]\s*\d{1,2}\s*[./월-]\s*\d{1,2}",
+)
 
 
 def assert_no_personal_info(payload):
-    """저장소 바깥의 비공개 차단 목록과 대조해 해당 표현이 발견되면 빌드를 중단한다."""
-    if not os.path.exists(PRIVATE_GUARD_FILE):
-        return
-    with open(PRIVATE_GUARD_FILE, encoding="utf-8") as fh:
-        patterns = [line.strip() for line in fh if line.strip() and not line.strip().startswith("#")]
-    if not patterns:
-        return
-    blob = json.dumps(payload, ensure_ascii=False)
-    for pat in patterns:
-        if re.search(pat, blob):
-            raise SystemExit("[BLOCKED] 비공개 차단 목록에 해당하는 표현이 포함되어 빌드를 중단합니다.")
+    """Reject unsafe public output without logging the matched value."""
+    patterns = list(PERSONAL_BLOCK_PATTERNS)
+    try:
+        with open(PRIVATE_GUARD_FILE, encoding="utf-8") as fh:
+            patterns.extend(line.strip() for line in fh if line.strip() and not line.lstrip().startswith("#"))
+    except FileNotFoundError:
+        pass
+    except (OSError, UnicodeError):
+        raise SystemExit("[BLOCKED] Cannot read private filter configuration.") from None
+    try:
+        compiled = [re.compile(pattern) for pattern in patterns]
+    except re.error:
+        raise SystemExit("[BLOCKED] Invalid private filter configuration.") from None
+
+    def strings(value):
+        if isinstance(value, str):
+            yield unicodedata.normalize("NFKC", value)
+        elif isinstance(value, dict):
+            for item in value.values():
+                yield from strings(item)
+        elif isinstance(value, list):
+            for item in value:
+                yield from strings(item)
+
+    for value in strings(payload):
+        if any(pattern.search(value) for pattern in compiled):
+            raise SystemExit("[BLOCKED] 공개 데이터에 개인정보로 보이는 문구가 있어 저장하지 않았습니다.")
 
 
 def has(text, words):

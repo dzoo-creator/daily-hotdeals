@@ -4,6 +4,8 @@ import datetime as dt
 import json
 import os
 
+from scripts.build_deals import assert_no_personal_info
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DEALS = os.path.join(ROOT, "deals.json")
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -268,6 +270,8 @@ data["mallChecks"] = [
     },
 ]
 data["checkedAt"] = NOW
+
+assert_no_personal_info(data)
 
 with open(DEALS, "w", encoding="utf-8") as fh:
     json.dump(data, fh, ensure_ascii=False, indent=1)
