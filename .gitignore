@@ -1,0 +1,7 @@
+scripts/data/cache/
+scripts/data/*.log
+scripts/data/wiki-deals.json
+scripts/data/excluded.json
+__pycache__/
+*.pyc
+tmp/
