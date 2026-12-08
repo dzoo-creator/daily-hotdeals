@@ -1,7 +1,7 @@
 {
  "schemaVersion": 5,
  "date": "2026-12-09",
- "updatedAt": "2026-12-09T07:57:20+09:00",
+ "updatedAt": "2026-12-09T07:58:07+09:00",
  "malls": [
   "카카오 톡딜",
   "11번가(로얄슈미츠 IH 저압 압력솥 7L)",
@@ -266,7 +266,7 @@
    ],
    "shippingCost": 0,
    "endsAt": "2026-12-09T23:59:00+09:00",
-   "image": "https://st.kakaocdn.net/thumb/C375x375.fjpg/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fshoppingstore%2Fproduct%2F20261204160113_1c4b93a9aa8f4f7e82cf9f6a918bd75b.png",
+   "image": "https://st.kakaocdn.net/shoppingstore/product/20261204160113_1c4b93a9aa8f4f7e82cf9f6a918bd75b.png",
    "checkedOn": "2026-12-09"
   },
   {
@@ -326,7 +326,7 @@
    ],
    "shippingCost": 0,
    "endsAt": "2026-12-09T23:59:00+09:00",
-   "image": "downloads/deals-2026-12-07-morning/deals-2026-12-07-gochugaru-1kg.png",
+   "image": "https://st.kakaocdn.net/shoppingstore/product/20261201102452_06d70de039654f3b88305dbbceaa6ae3.jpg",
    "checkedOn": "2026-12-09"
   },
   {
@@ -385,7 +385,7 @@
    ],
    "shippingCost": 0,
    "endsAt": "2026-12-09T23:59:00+09:00",
-   "image": "downloads/deals-2026-12-07-morning/deals-2026-12-07-gouran-60.png",
+   "image": "https://st.kakaocdn.net/shoppingstore/product/20261110152832_4a48317a1ca4421381be7cd948074de8.png",
    "checkedOn": "2026-12-09"
   },
   {
