@@ -240,7 +240,8 @@ def wiki_to_deal(item, today):
         "linkType": "product",
         "rating": item.get("rating"),
         "reviewCount": item.get("reviewCount"),
-        "image": abs_image(item.get("image") or item.get("imgLarge")),
+        # 판매처 원본 이미지를 우선 쓰고, 없을 때만 hotdeal.wiki 미러 경로를 절대 URL로 바꾼다.
+        "image": item.get("imgLarge") or abs_image(item.get("image")),
         "detailUrl": item.get("detailUrl"),
     }
     if category == "food":
