@@ -5,3 +5,5 @@ scripts/data/excluded.json
 __pycache__/
 *.pyc
 tmp/
+scripts/data/kakao-recheck-*.json
+scripts/data/kakao-new-candidates-*.json
