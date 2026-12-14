@@ -1,0 +1,889 @@
+[
+ {
+  "store": "yogurtvillage",
+  "pid": "224050046",
+  "url": "https://store.kakao.com/yogurtvillage/products/224050046",
+  "name": "요빌 거품 싹뺀 진짜 대용량 수제 그릭요거트1kg 무가당 꾸덕 플레인",
+  "status": "ON_SALE",
+  "standard": 24900,
+  "discounted": 24900,
+  "minDisc": 24900,
+  "maxDisc": 33900,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261210120349",
+  "talkTo": "20261224115959",
+  "talkDiscount": 5000,
+  "shipFee": 0,
+  "reviewCount": 676,
+  "positive": 97,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20251118201945_4dbc63ca10b0475b8d889f5c8fdd9caf.jpg",
+  "categoryNames": [],
+  "maxTotal": 19500,
+  "bestCoupon": "톡채널 친구추가 1kg 할인쿠폰",
+  "bestCart": null,
+  "coupons": [
+   {
+    "name": "톡채널 친구 늘리기",
+    "discount": 100,
+    "expiredAt": "20261231235959"
+   }
+  ],
+  "options": [
+   {
+    "name": "플레인",
+    "stock": 994553,
+    "addPrice": 0,
+    "soldOut": false
+   },
+   {
+    "name": "얼그레이",
+    "stock": 9947,
+    "addPrice": 6000,
+    "soldOut": false
+   },
+   {
+    "name": "녹차",
+    "stock": 9967,
+    "addPrice": 6000,
+    "soldOut": false
+   },
+   {
+    "name": "바닐라빈",
+    "stock": 9933,
+    "addPrice": 9000,
+    "soldOut": false
+   },
+   {
+    "name": "흑임자",
+    "stock": 9953,
+    "addPrice": 9000,
+    "soldOut": false
+   }
+  ]
+ },
+ {
+  "store": "ourhomecommerce",
+  "pid": "519928852",
+  "url": "https://store.kakao.com/ourhomecommerce/products/519928852",
+  "name": "아워홈 온더고 간편 도시락 12팩 세트(제육 함박 차돌깍두기 파스타 등)",
+  "status": "ON_SALE",
+  "standard": 83800,
+  "discounted": 83800,
+  "minDisc": 83800,
+  "maxDisc": 83800,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261216235959",
+  "talkDiscount": 32800,
+  "shipFee": 0,
+  "reviewCount": 604,
+  "positive": 99,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20261201105124_777680d1a2fd4b9ba08b6eb9a534972c.jpg",
+  "categoryNames": [],
+  "maxTotal": 44175,
+  "bestCoupon": "[톡채널 친구] 온더고 추가 할인쿠폰",
+  "bestCart": "톡딜위크 5% 할인 (5만원 이상, 최대 5천원)",
+  "coupons": [
+   {
+    "name": "톡딜위크 5% 할인 (2만원 이상, 최대 2천원)",
+    "discount": 2000,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 7% 할인 (10만원 이상, 최대 7만원)",
+    "discount": 3570,
+    "expiredAt": "20261214165900"
+   }
+  ],
+  "options": [
+   {
+    "name": "01. 온더고 12종 SET",
+    "stock": 7717,
+    "addPrice": 0
+   },
+   {
+    "name": "02. 온더고X편스토랑 5종 SET",
+    "stock": 9704,
+    "addPrice": 0
+   },
+   {
+    "name": "03. 온더고 한식 4종 SET",
+    "stock": 9714,
+    "addPrice": 0
+   },
+   {
+    "name": "04. 온더고 덮밥 4종 SET",
+    "stock": 9633,
+    "addPrice": 0
+   }
+  ]
+ },
+ {
+  "store": "yoloburo",
+  "pid": "807363141",
+  "url": "https://store.kakao.com/yoloburo/products/807363141",
+  "name": "[한박스+한박스] [ 5종 모듬구성 ] 경주 명물 수미전병 ( 땅콩 / 부채 / 파래/ 오란다 / 생강 ) 1+1박스 구성",
+  "status": "ON_SALE",
+  "standard": 20900,
+  "discounted": 20900,
+  "minDisc": 17900,
+  "maxDisc": 21900,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261216235959",
+  "talkDiscount": 7000,
+  "shipFee": 0,
+  "reviewCount": 175,
+  "positive": 88,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20261027120754_53c8c318aa0d457cb678bf0c46702c19.jpg",
+  "categoryNames": [],
+  "maxTotal": 13800,
+  "bestCoupon": "플러스친구 추가할인쿠폰!",
+  "bestCart": null,
+  "coupons": [],
+  "options": [
+   {
+    "name": "1.경주명물 5종 수미전병 1+1박스",
+    "stock": 98421,
+    "addPrice": 0
+   },
+   {
+    "name": "2. 밀가루없는 고구마전병 X 4박스",
+    "stock": 99906,
+    "addPrice": -3000
+   },
+   {
+    "name": "3. 밀가루없는 고구마전병 X 6박스",
+    "stock": 99955,
+    "addPrice": 1000
+   }
+  ]
+ },
+ {
+  "store": "dongashop",
+  "pid": "815016421",
+  "url": "https://store.kakao.com/dongashop/products/815016421",
+  "name": "나랑드사이다 모음전 (오리지널,그린애플,파인애플)",
+  "status": "ON_SALE",
+  "standard": 16500,
+  "discounted": 16500,
+  "minDisc": 16500,
+  "maxDisc": 17900,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261216235959",
+  "talkDiscount": 4500,
+  "shipFee": 0,
+  "reviewCount": 55,
+  "positive": 100,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20260803095031_515d0bb1b8ef4d5fa38aae2a45d9e4cd.jpg",
+  "categoryNames": [],
+  "maxTotal": 10695,
+  "bestCoupon": "동아오츠카 추가 쿠폰",
+  "bestCart": null,
+  "coupons": [
+   {
+    "name": "동아오츠카 추가 쿠폰",
+    "discount": 500,
+    "expiredAt": "20261216235959"
+   },
+   {
+    "name": "동아오츠카 추가 쿠폰",
+    "discount": 500,
+    "expiredAt": "20261216235959"
+   },
+   {
+    "name": "톡딜위크 7% 할인 (10만원 이상, 최대 7만원)",
+    "discount": 840,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 5% 할인 (5만원 이상, 최대 5천원)",
+    "discount": 600,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 5% 할인 (2만원 이상, 최대 2천원)",
+    "discount": 600,
+    "expiredAt": "20261214165900"
+   }
+  ],
+  "options": [
+   {
+    "name": "(캔)345ml 24입 - 오리지널(출고지연)",
+    "stock": 7791,
+    "addPrice": 0
+   },
+   {
+    "name": "(캔)345ml 24입 - 그린애플(출고지연)",
+    "stock": 9140,
+    "addPrice": 0
+   },
+   {
+    "name": "(캔)345ml 24입 - 파인애플(출고지연)",
+    "stock": 9118,
+    "addPrice": 0
+   },
+   {
+    "name": "(캔) 245ml 30입 - 오리지널",
+    "stock": 9068,
+    "addPrice": 1000
+   },
+   {
+    "name": "(캔) 245ml 30입 - 그린애플",
+    "stock": 9709,
+    "addPrice": 1000
+   },
+   {
+    "name": "(캔) 245ml 30입 - 파인애플",
+    "stock": 9667,
+    "addPrice": 1000
+   },
+   {
+    "name": "(페트) 350ml 20입 - 오리지널",
+    "stock": 9629,
+    "addPrice": 1400
+   },
+   {
+    "name": "(페트) 350ml 20입 - 그린애플",
+    "stock": 9826,
+    "addPrice": 1400
+   },
+   {
+    "name": "(페트) 350ml 20입 - 파인애플",
+    "stock": 9810,
+    "addPrice": 1400
+   },
+   {
+    "name": "(페트) 1.25L 12입 - 오리지널",
+    "stock": 9862,
+    "addPrice": 1400
+   }
+  ]
+ },
+ {
+  "store": "essaleda",
+  "pid": "339004900",
+  "url": "https://store.kakao.com/essaleda/products/339004900",
+  "name": "26년산 햅쌀 찰지고 구수한 특등급 단일품종 어사명품 삼광쌀 10kg(아산맑은쌀/해나루쌀/새청무/오분도미/수향미 외)",
+  "status": "ON_SALE",
+  "standard": 43900,
+  "discounted": 43900,
+  "minDisc": 41900,
+  "maxDisc": 58300,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261216235959",
+  "talkDiscount": 9400,
+  "shipFee": 0,
+  "reviewCount": 1433,
+  "positive": 97,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20261023163605_6a03c36e095e404eb9fdd8a78285ab4e.jpg",
+  "categoryNames": [],
+  "maxTotal": 34500,
+  "bestCoupon": null,
+  "bestCart": null,
+  "coupons": [],
+  "options": [
+   {
+    "name": "(특등급) 어사명품 삼광쌀 10kg",
+    "stock": 92150,
+    "addPrice": 0,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 새청무 10kg",
+    "stock": 99544,
+    "addPrice": 400,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 알찬 우리맛쌀 10kg",
+    "stock": 99919,
+    "addPrice": -2000,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 새만금 청결미 10kg",
+    "stock": 99957,
+    "addPrice": -1000,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 삼시세끼 오분도미 삼광 10kg",
+    "stock": 99614,
+    "addPrice": 400,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 진품 경기미 10kg",
+    "stock": 99936,
+    "addPrice": 1000,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 맹골쌀 경기미 10kg",
+    "stock": 99987,
+    "addPrice": 1000,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 더쌀집 삼광미 10kg",
+    "stock": 99961,
+    "addPrice": 1400,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 당진해나루 삼광 10kg",
+    "stock": 99840,
+    "addPrice": 1400,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 아산맑은쌀 삼광 10kg",
+    "stock": 99920,
+    "addPrice": 3000,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 옥향미 10kg",
+    "stock": 99959,
+    "addPrice": 4000,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 안성 수찬미 10kg",
+    "stock": 99962,
+    "addPrice": 4000,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 여주쌀 알찬미 10kg",
+    "stock": 99960,
+    "addPrice": 6400,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 김포 금쌀 10kg",
+    "stock": 99993,
+    "addPrice": 6400,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 고성속초 오대미 10kg",
+    "stock": 99994,
+    "addPrice": 6400,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 김포 고시히까리 10kg",
+    "stock": 99951,
+    "addPrice": 8000,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 수향미 골든퀸3호 10kg",
+    "stock": 99935,
+    "addPrice": 9000,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 동송 철원오대쌀 10kg",
+    "stock": 99983,
+    "addPrice": 10000,
+    "soldOut": false
+   },
+   {
+    "name": "(상등급) 대왕님표 여주쌀 10kg",
+    "stock": 99991,
+    "addPrice": 12000,
+    "soldOut": false
+   },
+   {
+    "name": "(특등급) 임금님표 이천쌀 10kg",
+    "stock": 99892,
+    "addPrice": 14400,
+    "soldOut": false
+   }
+  ]
+ },
+ {
+  "store": "weple",
+  "pid": "795168170",
+  "url": "https://store.kakao.com/weple/products/795168170",
+  "name": "[더신선] 부드러운 1등급 초신선 한우 육회 300g / 풍부한 감칠맛과 깊은 육향",
+  "status": "ON_SALE",
+  "standard": 21900,
+  "discounted": 21900,
+  "minDisc": 16900,
+  "maxDisc": 22900,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261216235959",
+  "talkDiscount": 5000,
+  "shipFee": 0,
+  "reviewCount": 19,
+  "positive": 100,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20261015140754_3695790288534b9bb46dd70563f15698.png",
+  "categoryNames": [],
+  "maxTotal": 16800,
+  "bestCoupon": "톡채널 친구 고객 대상 상품 할인쿠폰 100원",
+  "bestCart": null,
+  "coupons": [
+   {
+    "name": "장바구니 4만원 이상 4000원 할인",
+    "discount": 4000,
+    "expiredAt": "20270111235959"
+   },
+   {
+    "name": "장바구니 2만원 이상 2000원 할인",
+    "discount": 2000,
+    "expiredAt": "20270111235959"
+   }
+  ],
+  "options": [
+   {
+    "name": "준비 후 순차 발송",
+    "stock": null,
+    "addPrice": null
+   },
+   {
+    "name": "12월 15일 화 발송",
+    "stock": null,
+    "addPrice": null
+   },
+   {
+    "name": "12월 16일 수 발송",
+    "stock": null,
+    "addPrice": null
+   },
+   {
+    "name": "12월 17일 목 발송",
+    "stock": null,
+    "addPrice": null
+   },
+   {
+    "name": "12월 18일 금 발송",
+    "stock": null,
+    "addPrice": null
+   }
+  ]
+ },
+ {
+  "store": "dongashop",
+  "pid": "599581708",
+  "url": "https://store.kakao.com/dongashop/products/599581708",
+  "name": "동아오츠카 라인바싸 500ml 무라벨 3종 (20입+20입) - 총 2박스 분리배송",
+  "status": "ON_SALE",
+  "standard": 22300,
+  "discounted": 22300,
+  "minDisc": 22300,
+  "maxDisc": 22300,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261216235959",
+  "talkDiscount": 6800,
+  "shipFee": 0,
+  "reviewCount": 1649,
+  "positive": 99,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20260831082939_ef68545eb4344bc8a43eaa238f8bf4a6.jpg",
+  "categoryNames": [],
+  "maxTotal": 13950,
+  "bestCoupon": "동아오츠카 추가 쿠폰",
+  "bestCart": null,
+  "coupons": [
+   {
+    "name": "동아오츠카 추가 쿠폰",
+    "discount": 500,
+    "expiredAt": "20261216235959"
+   },
+   {
+    "name": "동아오츠카 추가 쿠폰",
+    "discount": 500,
+    "expiredAt": "20261216235959"
+   },
+   {
+    "name": "톡딜위크 7% 할인 (10만원 이상, 최대 7만원)",
+    "discount": 1090,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 5% 할인 (5만원 이상, 최대 5천원)",
+    "discount": 780,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 5% 할인 (2만원 이상, 최대 2천원)",
+    "discount": 780,
+    "expiredAt": "20261214165900"
+   }
+  ],
+  "options": [
+   {
+    "name": "플레인 20입",
+    "stock": null,
+    "addPrice": null
+   },
+   {
+    "name": "레몬 20입",
+    "stock": null,
+    "addPrice": null
+   },
+   {
+    "name": "자몽 20입",
+    "stock": null,
+    "addPrice": null
+   }
+  ]
+ },
+ {
+  "store": "myhnb",
+  "pid": "89003354",
+  "url": "https://store.kakao.com/myhnb/products/89003354",
+  "name": "국산칫솔의 자존심!! 부광약품&바른생활 12입+12입(24입)+사은품",
+  "status": "ON_SALE",
+  "standard": 15800,
+  "discounted": 15800,
+  "minDisc": 7900,
+  "maxDisc": 21800,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261216235959",
+  "talkDiscount": 5900,
+  "shipFee": 0,
+  "reviewCount": 6612,
+  "positive": 98,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20261030102056_2938c1035564468981d2c7d0a2ff525c.jpg",
+  "categoryNames": [],
+  "maxTotal": 9900,
+  "bestCoupon": null,
+  "bestCart": null,
+  "coupons": [
+   {
+    "name": "톡딜위크 7% 할인 (10만원 이상, 최대 7만원)",
+    "discount": 700,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 5% 할인 (5만원 이상, 최대 5천원)",
+    "discount": 500,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 5% 할인 (2만원 이상, 최대 2천원)",
+    "discount": 500,
+    "expiredAt": "20261214165900"
+   }
+  ],
+  "options": [
+   {
+    "name": "0.(단독구매불가) 휴대용칫솔치약세트 2개",
+    "stock": 4846,
+    "addPrice": -7900
+   },
+   {
+    "name": "1.바른생활 아트컬렉션 초극세모 24입",
+    "stock": 4410,
+    "addPrice": 0
+   },
+   {
+    "name": "2.아트컬렉션 숯 초극세모 24입",
+    "stock": 4845,
+    "addPrice": 0
+   },
+   {
+    "name": "3.바른생활 콤팩트헤드 칫솔 초극세모 24입",
+    "stock": 4887,
+    "addPrice": 1000
+   },
+   {
+    "name": "4.바른생활 그린티 초극세모 24입",
+    "stock": 4978,
+    "addPrice": 1000
+   },
+   {
+    "name": "5.부광 콤팩트케어 칫솔 초극세모 24입",
+    "stock": 4899,
+    "addPrice": 2100
+   },
+   {
+    "name": "6.바른생활 아트컬렉션 초극세모 36입",
+    "stock": 4985,
+    "addPrice": 5100
+   },
+   {
+    "name": "7.아트컬렉션 숯 초극세모 36입",
+    "stock": 4985,
+    "addPrice": 5100
+   },
+   {
+    "name": "8.바른생활 콤팩트헤드 칫솔 초극세모 36입",
+    "stock": 4975,
+    "addPrice": 6000
+   },
+   {
+    "name": "9.바른생활 그린티 초극세모 36입",
+    "stock": 4998,
+    "addPrice": 6000
+   },
+   {
+    "name": "10.부광 콤팩트케어 칫솔 초극세모 36입",
+    "stock": 4946,
+    "addPrice": 6000
+   },
+   {
+    "name": "11.부광콤팩트12입+아트12입+그린티12입",
+    "stock": 4973,
+    "addPrice": 6000
+   },
+   {
+    "name": "12.부광콤팩트12입+아트숯12입+그린티12입",
+    "stock": 4943,
+    "addPrice": 6000
+   },
+   {
+    "name": "13.바른칫솔 초극세모 16입",
+    "stock": 4990,
+    "addPrice": -1000
+   },
+   {
+    "name": "14.올스텐다드 초극세모 16입",
+    "stock": 4982,
+    "addPrice": -1000
+   }
+  ]
+ },
+ {
+  "store": "namyangi",
+  "pid": "774027408",
+  "url": "https://store.kakao.com/namyangi/products/774027408",
+  "name": "아이엠마더 2~3단계 (800g 3캔/6캔) + 스틱 or 드롭스 1박스 (기획세트)",
+  "status": "ON_SALE",
+  "standard": 130000,
+  "discounted": 130000,
+  "minDisc": 130000,
+  "maxDisc": 249080,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261216235959",
+  "talkDiscount": 24800,
+  "shipFee": 0,
+  "reviewCount": 48,
+  "positive": 100,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20261208092132_583831e7d1034925b1de33992d6da11b.jpg",
+  "categoryNames": [],
+  "maxTotal": 88303,
+  "bestCoupon": "[카쇼라] 마더+스틱 100원 쿠폰✨",
+  "bestCart": "톡딜위크 7% 할인 (10만원 이상, 최대 7만원)",
+  "coupons": [
+   {
+    "name": "톡딜위크 5% 할인 (5만원 이상, 최대 5천원)",
+    "discount": 5000,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 5% 할인 (2만원 이상, 최대 2천원)",
+    "discount": 2000,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "[카쇼라] 장바구니 5,000원 쿠폰🛒",
+    "discount": 5000,
+    "expiredAt": "20261216235959"
+   }
+  ],
+  "options": [
+   {
+    "name": "마더 2단계 3캔+스틱 2단계 1박스",
+    "stock": 9201,
+    "addPrice": 0,
+    "soldOut": false
+   },
+   {
+    "name": "마더 3단계 3캔+스틱 3단계 1박스",
+    "stock": 9910,
+    "addPrice": 0,
+    "soldOut": false
+   },
+   {
+    "name": "★(추천) 마더2단계 6캔+스틱 2단계 1박스",
+    "stock": 9028,
+    "addPrice": 97690,
+    "soldOut": false
+   },
+   {
+    "name": "★(추천) 마더3단계 6캔+스틱 3단계 1박스",
+    "stock": 9825,
+    "addPrice": 97690,
+    "soldOut": false
+   },
+   {
+    "name": "마더 2단계 3캔+ 드롭스 1개",
+    "stock": 9997,
+    "addPrice": 21500,
+    "soldOut": false
+   },
+   {
+    "name": "마더 3단계 3캔+ 드롭스 1개",
+    "stock": 9998,
+    "addPrice": 21500,
+    "soldOut": false
+   },
+   {
+    "name": "★(추천) 마더 2단계 6캔+ 드롭스 1개",
+    "stock": 9998,
+    "addPrice": 119080,
+    "soldOut": false
+   },
+   {
+    "name": "★(추천) 마더 3단계 6캔+ 드롭스 1개",
+    "stock": 9999,
+    "addPrice": 119080,
+    "soldOut": false
+   }
+  ]
+ },
+ {
+  "store": "mrdangol",
+  "pid": "707857243",
+  "url": "https://store.kakao.com/mrdangol/products/707857243",
+  "name": "[제철특가!] 경남 거창 부사사과 3kg(12-15과이내) 외 비파괴 당도선별 당도보장 12브릭스이상 아삭 새콤달콤 제철 사과",
+  "status": "ON_SALE",
+  "standard": 37900,
+  "discounted": 37900,
+  "minDisc": 37900,
+  "maxDisc": 47500,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261226235959",
+  "talkDiscount": 25000,
+  "shipFee": 0,
+  "reviewCount": 66,
+  "positive": 91,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20261108152149_2c3bb6df043845229673c752d694b0d3.jpg",
+  "categoryNames": [],
+  "maxTotal": 12800,
+  "bestCoupon": "단골깐부만 추가할인",
+  "bestCart": null,
+  "coupons": [],
+  "options": [
+   {
+    "name": "경남거창부사사과3kg(12-15과이내)",
+    "stock": 49761,
+    "addPrice": 0
+   },
+   {
+    "name": "MD픽★경남거창부사사과5kg(20-25과이내)",
+    "stock": 49779,
+    "addPrice": 5600
+   },
+   {
+    "name": "MD픽★경남거창부사사과3kg(10-12과이내)",
+    "stock": 49804,
+    "addPrice": 1000
+   },
+   {
+    "name": "경남거창부사사과5kg(17-20과이내)",
+    "stock": 49876,
+    "addPrice": 7600
+   },
+   {
+    "name": "(세척)경남거창부사사과3kg(12-15과이내)",
+    "stock": 49993,
+    "addPrice": 2000
+   },
+   {
+    "name": "(세척)경남거창부사사과5kg(20-25과이내)",
+    "stock": 49993,
+    "addPrice": 8000
+   },
+   {
+    "name": "(세척)경남거창부사사과3kg(10-12과이내)",
+    "stock": 49995,
+    "addPrice": 2600
+   },
+   {
+    "name": "(세척)경남거창부사사과5kg(17-20과이내)",
+    "stock": 49980,
+    "addPrice": 9600
+   }
+  ]
+ },
+ {
+  "store": "babybrezza",
+  "pid": "254408903",
+  "url": "https://store.kakao.com/babybrezza/products/254408903",
+  "name": "[연말결산특가!] 육아필수템 베이비 브레짜 원스텝 젖병세척기 / 분유제조기",
+  "status": "ON_SALE",
+  "standard": 359000,
+  "discounted": 359000,
+  "minDisc": 359000,
+  "maxDisc": 675000,
+  "talkStatus": "ON_SALE",
+  "talkFrom": "20261213170000",
+  "talkTo": "20261214165959",
+  "talkDiscount": 90000,
+  "shipFee": 0,
+  "reviewCount": 815,
+  "positive": 100,
+  "image": "https://st.kakaocdn.net/shoppingstore/product/20261103161441_ee1c9b162237483080134acdc35ba5bd.jpg",
+  "categoryNames": [],
+  "maxTotal": 237661,
+  "bestCoupon": null,
+  "bestCart": "톡딜위크 7% 할인 (10만원 이상, 최대 7만원)",
+  "coupons": [
+   {
+    "name": "톡딜위크 5% 할인 (5만원 이상, 최대 5천원)",
+    "discount": 5000,
+    "expiredAt": "20261214165900"
+   },
+   {
+    "name": "톡딜위크 5% 할인 (2만원 이상, 최대 2천원)",
+    "discount": 2000,
+    "expiredAt": "20261214165900"
+   }
+  ],
+  "options": [
+   {
+    "name": "젖병세척기 화이트",
+    "stock": 289,
+    "addPrice": 100000
+   },
+   {
+    "name": "젖병세척기 블랙",
+    "stock": 450,
+    "addPrice": 100000
+   },
+   {
+    "name": "분유제조기 화이트",
+    "stock": 379,
+    "addPrice": 0
+   },
+   {
+    "name": "분유제조기 블랙",
+    "stock": 484,
+    "addPrice": 0
+   },
+   {
+    "name": "[세트]젖병세척기 블랙+분유제조기 블랙",
+    "stock": 487,
+    "addPrice": 316000
+   },
+   {
+    "name": "[세트]젖병세척기 화이트+분유제조기 화이트",
+    "stock": 331,
+    "addPrice": 316000
+   },
+   {
+    "name": "[세트]젖병세척기 블랙+분유제조기 화이트",
+    "stock": 499,
+    "addPrice": 316000
+   },
+   {
+    "name": "[세트]젖병세척기 화이트+분유제조기 블랙",
+    "stock": 499,
+    "addPrice": 316000
+   }
+  ]
+ }
+]
